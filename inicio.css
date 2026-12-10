@@ -142,7 +142,7 @@
   font-size: 1.5rem;
   padding: 12px 24px;
 }
-@media (max-width: 900px) {
+@media (max-width: 768px) {
   .inicio-contenedor {
     flex-direction: column;
     padding: 16px;

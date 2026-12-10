@@ -258,7 +258,7 @@ footer {
 }
 
 
-@media (max-width: 667px) {
+@media (max-width: 768px) {
   .fila-zigzag {
     flex-direction: column;
   }
